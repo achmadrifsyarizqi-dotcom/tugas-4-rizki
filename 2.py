@@ -1,14 +1,7 @@
-y = True
-x = False
-#tidak terpenuhi
-print("Cuaca cerah :" , y)
-print("Pr beres :",x)
-print ("Apakah bisa bermain :",x)
+Tinggi_Siti = 160
+Tinggi_andi = 165
 
-print()
-print("================================")
-print()
-#terpenuhi
-print("Cuaca cerah :" , y)
-print("Pr beres :",y)
-print ("Apakah bisa bermain :",y)
+print (Tinggi_andi, '==' ,Tinggi_Siti,'=',Tinggi_andi == Tinggi_Siti)
+print (Tinggi_andi, '!=' ,Tinggi_Siti,'=',Tinggi_andi != Tinggi_Siti)
+print (Tinggi_andi, '>' ,Tinggi_Siti,'=',Tinggi_andi >= Tinggi_Siti)
+print (Tinggi_andi, '<' ,Tinggi_Siti,'=',Tinggi_andi < Tinggi_Siti)

@@ -1,7 +1,11 @@
-Saldo_awal = 50000
-isi_ulang = 20000
-Beli_kuota = 30000
-a = Saldo_awal + isi_ulang - Beli_kuota
-print ("Saldo Awal =",Saldo_awal)
-print ("Isi saldo sebesar =" ,isi_ulang)
-print("Sisa saldo =",a)
+num1 = 6
+num2 = 3
+
+Hasil_and = num1 & num2
+print ("Hasil binner dari and =" ,bin(Hasil_and))
+
+Hasil_or = num1 | num2
+print ("Hasil binner dari or =" ,bin(Hasil_or))
+
+Hasil_xor = num1 ^ num2
+print ("Hasil binner dari xor =" , bin (Hasil_xor))

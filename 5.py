@@ -1,11 +1,7 @@
-Nama = "eka"
-Nama_ikut_lomba = ["irwan","imam","ridwa"]
-Hasil = Nama in Nama_ikut_lomba
-
-print ("apa eke terdaftar : ",Hasil)
-
-Kalimat = "Saya suka belajar python"
-target = "python"
-Hasil = target in Kalimat
-
-print ("Apakah kata",target,'ada di kalimat :',Hasil)
+Saldo_awal = 50000
+isi_ulang = 20000
+Beli_kuota = 30000
+a = Saldo_awal + isi_ulang - Beli_kuota
+print ("Saldo Awal =",Saldo_awal)
+print ("Isi saldo sebesar =" ,isi_ulang)
+print("Sisa saldo =",a)
